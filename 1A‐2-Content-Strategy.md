@@ -8,6 +8,7 @@
 * Training and Development
 * Eco-Friendly Business
 ## User personas
+
 ### Gardening Enthusiast - Grace Green Thumb
 Age: 35
 
@@ -33,3 +34,17 @@ Occupation: Marketing Executive
 Taylor is a busy professional with a love for plants and gardening.
 They often buy plants as gifts for friends and family on special occasions.
 Taylor values unique and visually appealing plant arrangements for gifting.
+
+### David GreenEvent - The Eco-Friendly Event Organizer
+
+Age: 40
+
+Gender: Male
+
+Location: Victoria
+
+Occupation: Event Manager
+
+David specializes in organizing eco-friendly events, including corporate retreats, workshops, and team-building activities.
+He is passionate about sustainability, environmental awareness, and incorporating nature-themed elements into events.
+David has a keen interest in plants and believes in creating events that leave a positive impact on the environment.
