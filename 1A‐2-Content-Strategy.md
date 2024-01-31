@@ -69,5 +69,56 @@ As an eco-conscious Event Manager in Victoria, David GreenEvent seeks a plant nu
 
 ## Content outline
 
+### Universal Content
+1. Header
+   Logo
+   Products
+   Contact Us
+   Gallery
+   About Us
+   Corporate
+   Wedding
+   Certificates
+   FaQ
+2. Footer
+   Logo
+   Contact
+   Product
+   Contact
+   Gallery
+   About
+   Corporate
+   Wedding
+   Certificate
+   FaQ
+3. Home Page
+   Hero Images(Slider)
+   Special Occasion Ad(e.g. Valentine's Day)
+   Weeding CTA
+   Event CTA
+   Find Products CTA
+4. Products
+   Filter (Categories)
+   Product List
+5. Contact Us
+   Contact form
+   Call Us CTA
+   Email Us CTA
+   Map(Location)
+6. Gallery
+   View Picture
+7. About Us
+   Our Mission
+   Testimonial
+   Our Team
+8. Corporate / Wedding
+   Contact form
+9. Certificates
+   Contact Us
+10.FaQ
+   Listed Question
+   
+
+
 
 
