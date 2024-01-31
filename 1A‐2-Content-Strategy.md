@@ -57,4 +57,17 @@ As a busy Marketing Executive in Courtenay, Taylor Plantlover seeks a plant shop
 
 As an eco-conscious Event Manager in Victoria, David GreenEvent seeks a plant nursery that shares his passion for sustainability, offering a diverse range of eco-friendly plants and nature-themed elements to elevate the environmental impact and aesthetics of his events.
 
+##  Call to actions
+
+* Explore our latest offerings
+* Share your feedback
+* online garden store
+* caring for the planet
+* Connect with our gardening community
+* Grow your gardening skills
+* Explore our eco-friendly collection
+
+## Content outline
+
+
 
