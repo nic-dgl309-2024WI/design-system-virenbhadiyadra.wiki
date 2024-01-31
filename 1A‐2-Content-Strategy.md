@@ -48,3 +48,13 @@ Occupation: Event Manager
 David specializes in organizing eco-friendly events, including corporate retreats, workshops, and team-building activities.
 He is passionate about sustainability, environmental awareness, and incorporating nature-themed elements into events.
 David has a keen interest in plants and believes in creating events that leave a positive impact on the environment.
+
+## Need statements
+
+Grace Green Thumb, a landscape designer in Comox Valley, seeks a plant nursery that offers a diverse selection of high-quality plants, expert guidance on plant care, and a commitment to sustainability, catering to her professional and personal gardening projects.
+
+As a busy Marketing Executive in Courtenay, Taylor Plantlover seeks a plant shop that offers distinctive and visually appealing plant arrangements, providing a convenient and aesthetically pleasing solution for their gift-giving occasions.
+
+As an eco-conscious Event Manager in Victoria, David GreenEvent seeks a plant nursery that shares his passion for sustainability, offering a diverse range of eco-friendly plants and nature-themed elements to elevate the environmental impact and aesthetics of his events.
+
+
