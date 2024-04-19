@@ -47,7 +47,7 @@
 * Designing from wireframes
 
 ## Bonus work
-
+* Change button colors to match in theme for the index file
 
 
  
