@@ -39,6 +39,15 @@
 ## Revisions
 * Add comments
 * Change the footer color.
+* Remove design-system.css from the website page.
+
+## Reflection
+* How to give proper comments
+* Layout design
+* Designing from wireframes
+
+## Bonus work
+
 
 
  
